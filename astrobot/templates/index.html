@@ -12,7 +12,6 @@
 
     <!-- Logo at Top-Left -->
     <div class="logo-container">
-        <img src="/static/logo.png" alt="AstroBot Logo" class="logo">
         <h1>AstroBot</h1>
     </div>
 
@@ -41,9 +40,8 @@
     <footer class="page-footer">
         <p>About AstroBot: Your Cosmic Companion for exploring the universe.</p>
         <div class="contact-details">
-            <a href="mailto:astrobot@example.com">Email</a>
-            <a href="https://github.com/astrobot" target="_blank">GitHub</a>
-            <a href="https://linkedin.com/in/astrobot" target="_blank">LinkedIn</a>
+            <a href="https://github.com/codinpanda" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/in/priyanshu-saini-9a5b702a2" target="_blank">LinkedIn</a>
         </div>
     </footer>
 
@@ -81,13 +79,6 @@
             const messageContainer = document.createElement("div");
             messageContainer.classList.add("message-container", sender);
 
-            if (sender === "bot") {
-                const botAvatar = document.createElement("img");
-                botAvatar.src = "/static/bot-avatar.png";
-                botAvatar.alt = "Bot Avatar";
-                botAvatar.classList.add("avatar");
-                messageContainer.appendChild(botAvatar);
-            }
             const messageDiv = document.createElement("div");
             messageDiv.classList.add("message");
             messageDiv.textContent = sender === "user" ? message : "";
